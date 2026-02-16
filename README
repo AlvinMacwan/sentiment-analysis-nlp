@@ -1,0 +1,29 @@
+# 🎬 Sentiment Analysis using NLP (IMDB Dataset)
+
+This project is a Sentiment Analysis system that classifies movie reviews as Positive or Negative using Machine Learning.
+
+## 📌 Features
+- Text preprocessing using NLTK
+- TF-IDF Vectorization
+- Logistic Regression model
+- 85-90% accuracy
+- User input sentiment prediction
+
+## 🛠️ Technologies Used
+- Python
+- Pandas
+- NLTK
+- Scikit-learn
+
+## 📊 Dataset
+IMDB Movie Reviews Dataset (50,000 reviews)
+
+## 🚀 How to Run
+
+1. Install dependencies:
+
+2. Run the program:
+
+## 📈 Output
+The model prints accuracy and allows user input for sentiment prediction.
+
